@@ -2,7 +2,7 @@
 
 ## This repository contains the following documents
 
-memo.pdf: A 2-page report presented to Dr. Jill Speece of the California Polytechnic State University, San Luis Obispo department of Industrial and Manufacturing Engineering. It contains a thorough breakdown of the following research questions she had asked for further assistance with: 
+<b>memo.pdf</b>: A 2-page report presented to Dr. Jill Speece of the California Polytechnic State University, San Luis Obispo department of Industrial and Manufacturing Engineering. It contains a thorough breakdown of the following research questions she had asked for further assistance with: 
 
 1. How do Palm Direction and Auditory Stimuli affect grip strength, after accounting for a person's sex?
 2. How can the experimental procedure be optimized?
