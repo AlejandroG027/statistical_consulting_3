@@ -19,5 +19,9 @@ I. Data And Statistical Methods:
 II. Results and Discussion: 
 - A table of coefficients accompanied by VIF factors and p-values to identify any multicollinearity and statistically significant predictors. A discussion also follows as a practical interpretation of the provided table, as well as suggestions on the minimum sample size that improves the power of the experiment, and ways to properly identify a wider range of significant predictor combinations.
 
+This study was completed with MiniTab.
+
+<b>Note</b>: Unfortunately, I was not able to pull the raw data for this analysis on time, as the MiniTab subscription under my Cal Poly credentials was terminated after my graduation.
+
 
 
